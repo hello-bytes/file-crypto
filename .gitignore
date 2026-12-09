@@ -33,3 +33,4 @@ go.work.sum
 
 *.hke
 test.sh
+filecrypt
